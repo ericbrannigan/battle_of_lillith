@@ -1,0 +1,31 @@
+[
+  {
+      "id": "poison_dust",
+      "name" : "Poison Dust",
+      "description": "Do 5% damage each turn for 5 turns.",
+      "type": "dot",
+      "selfOrOthers": "both",
+      "attribute": "TOTAL_HP",
+      "effectTurnDuration": 5,
+      "effect" : { "ailment": "POISON", "baseDamage": 2 }
+    },
+    {
+      "id": "hp_potion",
+      "name" : "HP Potion",
+      "description": "Increase HP by 20%",
+      "type": "potion",
+      "selfOrOthers": "self",
+      "attribute": "TOTAL_HP",
+      "effect" : { "percentage": 0.2 }
+    },
+    {
+      "id": "death",
+      "name": "Death",
+      "description": "Decrease total HP 50% for three turns",
+      "type": "potion",
+      "selfOrOthers": "others",
+      "attribute": "TOTAL_HP",
+      "effectTurnDuration": 3,
+      "effect" : { "percentage": 0.5 }
+    }
+]

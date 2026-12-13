@@ -1,0 +1,6 @@
+[
+  { "id": "iron_sword", "name": "Iron Sword", "type": "SWORD",  "damage": 14, "delay": 231 },
+  { "id": "katana",     "name": "Katana",     "type": "KATANA", "damage": 10, "delay": 230 },
+  { "id": "knife",      "name": "Knife",      "type": "KNIFE",  "damage": 6,  "delay": 200 },
+  { "id": "staff",      "name": "Staff",      "type": "STAFF",  "damage": 11, "delay": 350 }
+]

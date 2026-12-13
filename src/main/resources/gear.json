@@ -1,0 +1,49 @@
+{
+  "head": {
+    "empress_pin": {
+      "name": "Empress Pin",
+      "slot": "HEAD",
+      "levelRequirement": 0
+    }
+  },
+  "body": {
+    "dalmatica": {
+      "name": "Dalmatica",
+      "slot": "BODY",
+      "levelRequirement": 0
+    }
+  },
+  "hand": {
+    "alkyloneuss_bracelets": {
+      "name": "Alkyloneus's Bracelets",
+      "slot": "HAND",
+      "levelRequirement": 0
+    }
+  },
+  "ring": {
+    "snipers_ring": {
+      "name": "Sniper's Ring",
+      "slot": "RING",
+      "levelRequirement": 0
+    },
+    "ruby_ring": {
+      "name": "Ruby Ring",
+      "slot": "RING",
+      "levelRequirement": 0
+  }
+  },
+  "leg": {
+    "byakkos_haidate": {
+      "name": "Byakkos's Haidate",
+      "slot": "LEG",
+      "levelRequirement:": 0
+    }
+  },
+  "feet": {
+    "fuma_suneate": {
+      "name": "Fuma Sune-ate",
+      "slow": "FEET",
+      "levelRequirement:": 0
+    }
+  }
+}

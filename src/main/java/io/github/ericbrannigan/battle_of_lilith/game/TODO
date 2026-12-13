@@ -1,0 +1,44 @@
+1. Create job classes
+    RED_MAGE
+        *relies on debuff/buff spells to maintain balance with melee
+        *magic_attack spells with INT modifier
+        *magic_attack is a % that can be increased by food and gear
+        *magic_fastCast increases speed at which spells complete
+        *can use swords, knives, shields, and staves
+
+    WARRIOR
+        *relies on pure melee and defense gear/food
+        *attack_increase: % added to damage based on gear/food
+        *VIT main modifier for defense
+        *job skills:
+            -enhance defense at expense of attack
+            -enhance attack at expense of defense
+        *weapon skills: TP will allow weapon skills to be enacted
+        *skillchains: weapon skills in succession will create added damage.
+            -weapon skills have to be done in specific order to create an elementally aligned skillchain
+        *can use swords, axes, great axes, shields
+        *haste increases speed of attack
+
+
+    NINJA
+        *relies on shadows that mitigate damage due to low defense
+        *magic_fastCast affects speed of shadow spell
+        *haste increases speed of attack
+        *haste decreases shadow spell cooldown
+        *damage spells that only do damage if done using elemental wheel
+        *INT increases ninja damage spells
+        *magic_attack increases ninja damage spells
+        *can use single/dual weapons. Swords, knives, katanas, and shields
+
+
+2. Create weapon classes
+
+3. Attack calculation
+
+4. Defense calculation
+
+5. FILTER OUT USER INPUTS TO PREVENT WRONG INPUTS
+
+
+
+Fix HP overspill from potion usage. COMPLETED
